@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs & temp
+*.log
+tmp/
+temp/
+.cache/
+
+# Local secrets / env
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+
+# Large binary outputs (keep structure, ignore heavy files if needed)
+# 06_Outputs/**/*.pdf
+# 06_Outputs/**/*.pptx
+
+# Git
+*.orig
